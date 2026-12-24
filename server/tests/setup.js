@@ -12,7 +12,7 @@ let memoryServer;
 beforeAll(async () => {
   memoryServer = await MongoMemoryServer.create();
   await mongoose.connect(memoryServer.getUri());
-});
+}, 600000); // first run downloads the MongoDB binary
 
 afterEach(async () => {
   const collections = mongoose.connection.collections;
