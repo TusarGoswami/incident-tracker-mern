@@ -7,7 +7,8 @@
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
     "test": "node --experimental-vm-modules ../node_modules/jest/bin/jest.js --runInBand",
-    "seed": "node src/scripts/seed.js"
+    "seed": "node src/scripts/seed.js",
+    "send-fake-alerts": "node src/scripts/sendFakeAlerts.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

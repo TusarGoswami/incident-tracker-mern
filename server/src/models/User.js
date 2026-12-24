@@ -12,7 +12,8 @@ const userSchema = new mongoose.Schema(
       trim: true
     },
     passwordHash: { type: String, required: true, select: false },
-    role: { type: String, enum: ["admin", "engineer"], required: true }
+    role: { type: String, enum: ["admin", "engineer"], required: true },
+    onCallLevel: { type: Number, min: 1, default: null }
   },
   { timestamps: true }
 );
